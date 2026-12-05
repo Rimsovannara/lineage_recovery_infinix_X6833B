@@ -1,0 +1,6 @@
+out/
+out_test/
+*.img.bak
+*.log
+__pycache__/
+.DS_Store

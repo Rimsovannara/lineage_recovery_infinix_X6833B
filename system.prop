@@ -1,0 +1,6 @@
+# Fstab
+ro.postinstall.fstab.prefix=/system
+
+# ADB in recovery
+ro.adb.secure=0
+ro.debuggable=1

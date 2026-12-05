@@ -1,0 +1,20 @@
+//
+// Copyright (C) 2023-2026 The OrangeFox Recovery Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_static {
+    name: "libinit_X6833B",
+    header_libs: [
+        "libbase_headers",
+    ],
+    cflags: [
+        "-Wall",
+    ],
+    static_libs: [
+        "libbase",
+    ],
+    srcs: ["init_X6833B.cpp"],
+    recovery_available: true,
+}
