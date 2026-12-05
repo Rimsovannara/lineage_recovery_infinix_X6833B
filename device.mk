@@ -7,7 +7,7 @@
 LOCAL_PATH := device/infinix/X6833B
 
 # GSI keys & emulated storage
-$(call inherit-product, $(SRC_TARGET_DIR)/product/gsi_keys.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/developer_gsi_keys.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
 # Dynamic Partitions
