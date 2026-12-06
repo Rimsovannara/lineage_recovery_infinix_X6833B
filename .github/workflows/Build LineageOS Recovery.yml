@@ -84,8 +84,9 @@ jobs:
             "$MANIFEST_DIR/.repo/manifests" \
             "$MANIFEST_DIR/.repo/local_manifests/remove-non-recovery.xml"
           repo sync -c -j4 --force-sync --no-clone-bundle --no-tags
-          # hwui is unused by recovery and references omitted external/skia on host
+          # Remove ROM-only blueprints unused by recovery (hwui -> omitted skia; sensitive_pn.xml -> omitted spn-schema)
           rm -rf "$MANIFEST_DIR/frameworks/base/libs/hwui"
+          rm -f "$MANIFEST_DIR/vendor/lineage/prebuilt/common/Android.bp"
           df -h
 
       - name: Copy X6833B device tree into manifest
