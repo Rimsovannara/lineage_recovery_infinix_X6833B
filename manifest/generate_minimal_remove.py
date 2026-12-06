@@ -47,8 +47,9 @@ KEEP_EXACT = {
     "prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8",
     "prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9",
     "prebuilts/go/linux-x86",
-    "prebuilts/jdk/jdk11",
     "prebuilts/misc",
+    "prebuilts/python/linux-x86",
+    "prebuilts/r8",
     "prebuilts/runtime",
     "prebuilts/rust",
     "prebuilts/sdk",
@@ -70,6 +71,7 @@ KEEP_EXACT = {
 KEEP_PREFIXES = (
     "build/",
     "packages/modules/",
+    "prebuilts/jdk/",
     "prebuilts/module_sdk/",
     "system/",
 )
