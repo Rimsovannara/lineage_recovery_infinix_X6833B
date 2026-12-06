@@ -84,8 +84,9 @@ jobs:
             "$MANIFEST_DIR/.repo/manifests" \
             "$MANIFEST_DIR/.repo/local_manifests/remove-non-recovery.xml"
           repo sync -c -j4 --force-sync --no-clone-bundle --no-tags
-          # Remove ROM-only blueprints unused by recovery (hwui -> omitted skia; sensitive_pn.xml -> omitted spn-schema)
-          rm -rf "$MANIFEST_DIR/frameworks/base/libs/hwui"
+          # Remove ROM-only blueprints unused by recovery (hwui -> skia; sensitive_pn -> spn-schema; Virtualization -> kernel/prebuilts)
+          rm -rf "$MANIFEST_DIR/frameworks/base/libs/hwui" \
+                 "$MANIFEST_DIR/packages/modules/Virtualization"
           rm -f "$MANIFEST_DIR/vendor/lineage/prebuilt/common/Android.bp"
           df -h
 
