@@ -49,7 +49,9 @@ KEEP_EXACT = {
     "prebuilts/go/linux-x86",
     "prebuilts/jdk/jdk11",
     "prebuilts/misc",
+    "prebuilts/runtime",
     "prebuilts/rust",
+    "prebuilts/sdk",
     "prebuilts/tools",
     "prebuilts/tools-lineage",
     "prebuilts/vndk/v31",
@@ -68,6 +70,7 @@ KEEP_EXACT = {
 KEEP_PREFIXES = (
     "build/",
     "packages/modules/",
+    "prebuilts/module_sdk/",
     "system/",
 )
 
