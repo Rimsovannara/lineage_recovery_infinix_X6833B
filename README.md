@@ -11,8 +11,7 @@ Standalone LineageOS 20.0 Recovery (`lineage-20.0`) device tree for the **Infini
 - **Image**: [`vendor_boot.img`](https://github.com/Rimsovannara/lineage_recovery_infinix_X6833B/releases/download/v2.0-A14-240703V808/vendor_boot.img) (`64 MiB`, `LK_RAMDISK_SIZE`: `27.22 / 64.00 MiB`)
 - **SHA-256**: `c61743896e1d26c9664b3b9f45d05f9a27daed562e7131269b010e9713f62b0c`
 
-### Android 13 / XOS 13 (`230113V298` — Legacy)
-- **Release**: [`v1.0-A13-230113V298`](https://github.com/Rimsovannara/lineage_recovery_infinix_X6833B/releases/tag/v1.0-A13-230113V298) (for devices still on Android 13 / `5.10.136` vendor firmware)
+> **Note:** LineageOS 20.0 Recovery targets Android 14 (`240703V808`) firmware only. For Android 13 (`230113V298`), use TWRP, OrangeFox, PBRP, or SHRP `v1.0-A13-230113V298`.
 
 ## Device Specifications (`240703V808` / Android 14)
 
@@ -31,11 +30,12 @@ Standalone LineageOS 20.0 Recovery (`lineage-20.0`) device tree for the **Infini
 - **Clean Recovery & OS Boot**: Exact A14 `240703V808` / `240703V680` kernel modules, DTB, Virtual A/B `snapuserd`, and bootloader-compliant `LK_RAMDISK_SIZE` (`27.22 / 64.00 MiB`).
 - **Novatek NT36672E Touchscreen Fixed**: Bundles all 5 `/vendor/firmware/novatek_ts_fw*.bin` firmware images + patched `transsion_touch.ko` (verified live: `nvt_update_firmware success`, `fw_ver=0x22`, `PID=0x6292`).
 - **Storage, Decryption & Dynamic Partitions**: Verified live: ADB root (`ro.adb.secure=0`), Virtual A/B snapshot support, `adb sideload`, and `fastbootd`.
-- **USB Connectivity & Haptics**: ADB, Sideload, MTP, `fastbootd`, and AWINIC `aw8622x_haptic` vibration support.
+- **USB Connectivity & Haptics**: ADB, `adb sideload`, `fastbootd`, and AWINIC `aw8622x_haptic` vibration support.
 
 ## Flashing Instructions (Unlocked Bootloader)
 
 ```bash
+adb reboot bootloader
 fastboot flash vendor_boot vendor_boot.img
 fastboot reboot recovery
 ```
@@ -49,4 +49,4 @@ fastboot reboot recovery
 - **PitchBlack Recovery (PBRP) A14**: [pbrp_device_infinix_X6833B](https://github.com/Rimsovannara/pbrp_device_infinix_X6833B/releases/tag/v2.0-A14-240703V808)
 - **SkyHawk Recovery (SHRP-Reborn) A14**: [shrp_device_infinix_X6833B](https://github.com/Rimsovannara/shrp_device_infinix_X6833B/releases/tag/v2.0-A14-240703V808)
 - **LineageOS 20.0 Recovery A14**: [lineage_recovery_infinix_X6833B](https://github.com/Rimsovannara/lineage_recovery_infinix_X6833B/releases/tag/v2.0-A14-240703V808)
-- **HyperOS 4 China (Android 17) Port**: [hyperos4_port_infinix_X6833B](https://github.com/Rimsovannara/hyperos4_port_infinix_X6833B/releases)
+- **HyperOS 4 China (Android 17) Champion Port (`r8`)**: [GitHub Repo](https://github.com/Rimsovannara/hyperos4_port_infinix_X6833B) · [1-Click Single ZIP (SourceForge)](https://sourceforge.net/projects/hyperos4-infinix-x6833b/files/HyperOS4-OS4.0.4.0.XOJCNXM-X6833B-Experimental-Port-r8.zip/download)
