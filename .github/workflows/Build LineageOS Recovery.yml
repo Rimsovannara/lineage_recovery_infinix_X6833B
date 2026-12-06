@@ -12,7 +12,7 @@ concurrency:
 
 jobs:
   build:
-    name: Build LineageOS 20.0 Recovery (X6833B Android 13)
+    name: Build LineageOS 20.0 Recovery (X6833B Android 14)
     runs-on: ubuntu-22.04
 
     env:
@@ -137,7 +137,7 @@ jobs:
       - name: Upload LineageOS Recovery build artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: LineageOS-20-Recovery-${{ env.DEVICE_CODENAME }}-A13-${{ github.run_number }}
+          name: LineageOS-20-Recovery-${{ env.DEVICE_CODENAME }}-A14-${{ github.run_number }}
           path: artifacts/
           retention-days: 30
           if-no-files-found: error

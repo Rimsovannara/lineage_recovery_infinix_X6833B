@@ -1,4 +1,4 @@
-# Android fstab file for Infinix Note 30 (X6833B) - XOS 13 / Android 13 (230113V298)
+# Android fstab file for Infinix Note 30 (X6833B) - XOS 14 / Android 14 (240703V808 / 240703V680)
 # Includes erofs + ext4 fallbacks for logical partitions so both stock XOS 13 and custom ROMs/GSIs boot.
 
 system /system erofs ro wait,slotselect,avb=vbmeta_system,logical,first_stage_mount,avb_keys=/avb/q-gsi.avbpubkey:/avb/r-gsi.avbpubkey:/avb/s-gsi.avbpubkey
@@ -10,7 +10,7 @@ vendor /vendor ext4 ro wait,slotselect,avb,logical,first_stage_mount
 product /product erofs ro wait,slotselect,avb,logical,first_stage_mount
 product /product ext4 ro wait,slotselect,avb,logical,first_stage_mount
 
-system_ext /system_ext erofs ro wait,slotselect,avb,logical,first_stage_mount
+system_ext /system_ext erofs ro wait,slotselect,avb=vbmeta_system,logical,first_stage_mount,avb_keys=/avb/q-gsi.avbpubkey:/avb/r-gsi.avbpubkey:/avb/s-gsi.avbpubkey
 system_ext /system_ext ext4 ro wait,slotselect,avb,logical,first_stage_mount
 
 vendor_dlkm /vendor_dlkm ext4 ro wait,slotselect,avb,logical,first_stage_mount
